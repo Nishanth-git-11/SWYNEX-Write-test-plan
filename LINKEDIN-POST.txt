@@ -1,0 +1,12 @@
+Finished Task 1 of my @SWYNEX Technologies Software Testing QA internship: writing a test plan for a simulated retail app (catalog, cart and checkout mock).
+
+What I did:
+- Scoped the plan and scored all 24 practice cases by risk (priority x feature impact), so checkout cases get tested first.
+- Compared each expected result with a simple rule set. 15 of 24 didn't match (for example, 6 cases expect an invalid identifier to succeed). I flagged them instead of quietly "fixing" them and listed the questions a product owner would need to answer.
+- Ran 5 validation tests with expected vs. observed results and a log. One fails on purpose because it exposes a flaw in the test data.
+
+Limitation: there is no real app in this exercise, so "observed" results come from a small rule set I wrote. The same cases should be re-run against a real build.
+
+Repo: <PASTE YOUR LINK>
+
+#SWYNEX #Internship #SoftwareTesting #QA
